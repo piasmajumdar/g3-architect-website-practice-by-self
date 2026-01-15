@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.work-sans {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/* Shared Style */
+.bg-color-cream {
+    background-color: rgba(255, 144, 14, 0.1);
+}
+
+.text-dark01 {
+    color: rgba(19, 19, 19, 1);
+}
+
+.text-dark02 {
+    color: #424242;
+}
+
+.text-dark03 {
+    color: #727272;
+}
+
+.text-orange {
+    color: #FF900E;
+}
+
+.section-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+.display-flex {
+    display: flex;
+}
+
+img {
+    width: 100%;
+}
+
+.btn {
+    background-color: #FF900E;
+    color: white;
+    font-size: 1.25rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    padding: 20px 25px;
+}
+
+
+
+/* main style */
+nav {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-menu {
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.15rem;
+    margin-right: 25px;
+}
+
+nav,
+.banner,
+main>section {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+main>section {
+    margin-top: 130px;
+}
+
+
+.banner {
+    text-align: center;
+    padding-bottom: 45px;
+}
+
+.banner-text {
+    max-width: 862px;
+    margin: 0 auto;
+    margin-bottom: 49px;
+}
+
+.banner-title {
+    font-size: 4rem;
+}
+
+
+
+/* Quick List our features Section */
+
+.our-features {
+    gap: 73px;
+}
+
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.team-container img {
+    height: 342px;
+    width: 342px;
+}
+
+
+
+/* features you'll enjoy */
+.features-enjoy {
+    gap: 146px;
+}
+
+.feature-title {
+    padding-left: 20px;
+    border-left: 5px solid #FF900E;
+}
+
+.feature-card {
+    padding: 30px 40px 30px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.06);
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+#experience-badge {
+    font-size: 1.5rem;
+    font-weight: 500;
+    padding: 45px 42px;
+    margin-top: -120px;
+    margin-left: -92px;
+}
+
+#experience-year {
+    font-size: 4.08rem;
+    font-weight: bold;
+}
+
+
+/* some facts section */
+.fact-text {
+    max-width: 542px;
+}
+
+.fact-card-container {
+    justify-content: space-around;
+}
+
+.fact-card {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #FF900E;
+    border-radius: 8px;
+    height: 240px;
+    width: 240px;
+}
+
+.fact-card img {
+    max-width: 48px;
+    max-height: 48px;
+}
+
+#fact-number {
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+
+
+/* sponsor section style*/
+.sponsor-text {
+    text-align: center;
+    max-width: 542px;
+    margin: 50px auto;
+}
+
+.sponsor-icons-container {
+    justify-content: space-between;
+}
+
+.sponsor-icons-container img {
+    height: max-content;
+    width: max-content;
+    filter: grayscale(100%);
+}
+
+/* Footer section style */
+.footer {
+    text-align: center;
+    font-size: 1.25rem;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-bottom: 50px;
+}
+
+/* Responsive section for smaller device */
+@media screen and (max-width:576px) {
+
+    .navbar,
+    .nav-menu,
+    .our-features,
+    .features-enjoy,
+    .fact-card-container,
+    .sponsor-icons-container {
+        flex-direction: column;
+    }
+    .sponsor-icons-container {
+        gap: 30px;
+        align-items: center;
+    }
+
+    .fact-card-container {
+        gap: 10px;
+        align-items: center;
+    }
+
+    .nav-menu {
+        margin: 0 auto;
+    }
+
+    .team-container {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        justify-items: center;
+        gap: 25px;
+    }
+
+    #experience-badge {
+        padding: 45px 42px;
+        margin-top: 30px;
+        margin-left: 10px;
+    }
+
+}
